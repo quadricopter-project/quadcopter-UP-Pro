@@ -1,0 +1,14 @@
+# Binaires
+*.d
+*.o
+*.out
+a.out
+# Fichiers de verrouillage
+.~lock.*#
+
+# Environnements virtuels
+venv/
+.env
+
+#Fichiers systeme
+.DS_Store
