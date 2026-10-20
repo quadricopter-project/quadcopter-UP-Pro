@@ -11,9 +11,9 @@ project state, the decisions, and the test results.
 **You do not need to know Git, and you do not need to install anything.**
 
 - **You want to know where the project stands?** Read this page, then the task board in `docs/06-planning.md`.
-- **You have a question, or something blocks you?** [Open an Issue](#4-how-to-report-something-no-git-required) — it takes two minutes, from a phone, and you do **not** need to know anything about Git.
+- **You have a question, or something blocks you?** [Open an Issue](#how-to-report-something-no-git-required) — it takes two minutes, from a phone, and you do **not** need to know anything about Git.
 - **You want to know what has been decided and why?** The decision register in `docs/07-registre-decisions.md`.
-- **You are one of the two repository maintainers?** Read [CONTRIBUTING.md](CONTRIBUTING.md) and `docs/09-mode-demploi-equipe.md`.
+- **You are one of the two repository maintainers?** Read [CONTRIBUTING.md](CONTRIBUTING.md).
 
 
 ## 📖 Project's presentation
@@ -97,7 +97,7 @@ System master schematics are currently being digitized and will be uploaded to t
     </li>
 </ul>
 
-## 4. How to report something (no Git required)
+## 📨 How to report something (no Git required)
 
 Open the **Issues** tab → **New issue** → write a title and a few lines → **Create issue**.
 
@@ -124,11 +124,18 @@ website alone is enough to make a contribution.
 - [`docs/03-analyse-fonctionelle/`](docs/03-analyse-fonctionelle/) — Functional analysis and block diagrams
 - [`docs/04-architecture-systeme.md`](docs/04-architecture-systeme.md) — Hardware and software architecture
 - [`docs/05-choix-techniques.md`](docs/05-choix-techniques.md) — Trade-off studies and component selection
-- [`docs/06-planning.md`](docs/06-planning.md) — Task board, open questions, deadlines *(to be created)*
-- [`docs/07-registre-decisions.md`](docs/07-registre-decisions.md) — Decision register: what was decided, and why *(to be created)*
-- [`docs/08-journal-essais.md`](docs/08-journal-essais.md) — Test log and incident log *(to be created)*
-- [`docs/09-mode-demploi-equipe.md`](docs/09-mode-demploi-equipe.md) — How the team works with this repository *(to be created)*
+- [`docs/06-planning.md`](docs/06-planning.md) — Task board, open questions, deadlines
+- [`docs/07-registre-decisions.md`](docs/07-registre-decisions.md) — Decision register: what was decided, and why
+- [`docs/08-journal-essais.md`](docs/08-journal-essais.md) — Test log and incident log
 - [`CONTRIBUTING.md`](CONTRIBUTING.md) — The rules of the team
+
+> **Documents 06, 07 and 08 are templates.** They contain the structure and the
+> rules, not the content. Anything written between angle brackets — `<like
+> this>` — is a placeholder to be filled in by the team, or deleted.
+> **Never leave an invented value in these files:** an empty cell is honest, a
+> wrong cell is not, and a number nobody measured will be challenged during
+> the final presentation. Once a placeholder is filled, it becomes a project
+> fact, and must stay consistent with the other documents.
 
 ## ❓ Questions to settle with the project supervisor
 
