@@ -116,22 +116,9 @@ This part concerns the two people who write in the repository.
 
 | Who | Writes in the repository? | Tool used |
 | :--- | :--- | :--- |
-| **The 2 maintainers** | Yes | GitHub website, or Git command line |
+| **The maintainers** | Yes | GitHub website, or Git command line |
 | **Developers (firmware)** | Yes, for the code only | Git command line |
 | **Everyone else** | No | GitHub website, from a browser or a phone |
-
-**Why two maintainers, and not one?** Because a single maintainer becomes a blocking point: if that person is unavailable, the whole team is stuck. Two people who can both update the repository, and who both know the emergency procedures, remove that risk.
-
-Write access is not a reward for seniority, it is a tool. It is granted to the people who actually need to write, and the two maintainers decide together who those are.
-
-### Why the other members cannot simply edit a file
-
-On a **public** repository, any member can click the pencil icon, edit a file, and propose the change. On a **private** repository, the situation is different:
-
-- a member with read-only access sees the pencil icon, but **cannot save**;
-- when they try, GitHub offers to **fork** the repository — the change would then live in a *copy* of the project under their own account, and the Pull Request would come from that copy, not from the original repository.
-
-A fork of a private repository is a private copy that its owner is responsible for. The change looks like it was submitted, but it sits in the wrong place, and the team never sees it. This is why the Issues tab is the reporting channel (Part 1, Section 2).
 
 ## 8. Getting Started
 
