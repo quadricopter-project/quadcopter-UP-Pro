@@ -37,7 +37,7 @@ Project supervised by <strong>Mr. Koné Siriky</strong> (Project Sponsor / <stro
 
 | Member                                            | Project Role                               |
 | :------------------------------------------------ | :----------------------------------------- |
-| <strong>Anon Christ Messi</strong>                | Project Manager & System Integration       |
+| <strong>ANON Chrys Messi</strong>                | Project Manager & System Integration       |
 | <strong>Kouadio Kotokoun Koffi Mangnanti</strong> | Embedded C Development & Flight Control    |
 | <strong>Meledje Elmira Lyne-Angela</strong>       | Mechanical Engineering & CAD               |
 | <strong>Boni Ghislain</strong>                    | Electronics, Powertrain & Power Management |
